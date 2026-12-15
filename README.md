@@ -16,7 +16,7 @@
 3. **Isolating the True Superhost & Amenity Premiums (OLS Log-Linear Model, Adj. $R^2 = 0.70$):**
    * **Superhost badge:** Delivers a statistically significant **+7.1%** trust premium (**+5.9%** with district fixed effects, $p < 0.001$).
    * **High-value features:** Dishwasher (**+17.5%**, proxy for modern renovation), Free Parking (**+14.7%** / **+19.5%** within-district), and Sauna (**+9.4%**) drive significant premiums, whereas self check-in, dedicated workspace, and room-darkening shades show no statistically significant price lift.
-4. **The Commercial "Value" Gap & Revenue Upside:** Across 1,951 listings with $\ge 5$ reviews, commercial hosts score lower than individual hosts on all 6 service dimensions—led by **Value (−0.18)**, **Communication (−0.14)**, and **Accuracy (−0.13)**. Using the district fixed-effects model as a pricing benchmark, **197 active, top-rated listings ($\ge 4.8$ stars)**—predominantly individual hosts—are priced **>20% below market fair value**, leaving a median **+479 SEK/night** revenue opportunity on the table.
+4. **The Commercial "Value" Gap & Revenue Upside:** Among 1,951 listings with ≥5 reviews, commercial hosts trail individuals on all 6 service metrics, led by **Value (−0.18)**, **Communication (−0.14)**, and **Accuracy (−0.13)**. Benchmarking against the district fixed-effects model also reveals 197 active, top-rated listings (≥4.8 stars) priced >20% below fair value. Most are run by individual hosts, representing a median upside of +479 SEK/night.
 
 ---
 
